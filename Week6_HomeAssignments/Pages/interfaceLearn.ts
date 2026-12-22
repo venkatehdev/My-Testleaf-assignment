@@ -1,0 +1,3 @@
+interface pageRules {
+  verifyPage(): void 
+}
